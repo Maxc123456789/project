@@ -1,0 +1,31 @@
+{
+  "prices": [
+    { "id": "weekday", "title": "Weekday Pass", "price": 20, "desc": "Valid Monday – Friday" },
+    { "id": "weekend", "title": "Weekend Pass", "price": 35, "desc": "Valid Saturday & Sunday" },
+    { "id": "family", "title": "Family Pack", "price": 60, "desc": "2 Adults + 2 Kids" }
+  ],
+
+  "gallery": [
+    "https://picsum.photos/id/1011/800/600",
+    "https://picsum.photos/id/1015/800/600",
+    "https://picsum.photos/id/1016/800/600",
+    "https://picsum.photos/id/1020/800/600"
+  ],
+
+  "reviews": [
+    { "name": "Sarah", "text": "Amazing place! My kids loved it ❤️" },
+    { "name": "Daniel", "text": "Best weekend experience!" },
+    { "name": "Maria", "text": "Clean, organized, and very fun!" }
+  ],
+
+  "aboutImages": [
+    "https://picsum.photos/id/1025/800/600",
+    "https://picsum.photos/id/1027/800/600"
+  ],
+
+  "homeCarousel": [
+    "https://picsum.photos/id/1035/1400/800",
+    "https://picsum.photos/id/1036/1400/800",
+    "https://picsum.photos/id/1037/1400/800"
+  ]
+}
